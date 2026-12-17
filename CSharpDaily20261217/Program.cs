@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            PirateShip piratBanditterne = new PirateShip("Pirat Banditterne", "Kaptajn Dinasaur");
+            
         }
     }
 }
